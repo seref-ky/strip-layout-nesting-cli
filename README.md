@@ -2,7 +2,7 @@
 
 ![Python 3.12](https://img.shields.io/badge/Python-3.12-3776ab)
 ![License MIT](https://img.shields.io/badge/license-MIT-38bdf8)
-![Tests](https://img.shields.io/badge/pytest-39%20passed-238636)
+![Tests](https://img.shields.io/badge/pytest-40%20passed-238636)
 ![Net yield](https://img.shields.io/badge/L%20bracket%20net%20yield-75.70%25-f97316)
 
 Plan a repeating strip from one flat blank. Compare a single row with a pair of parts rotated 180° relative to each other. Inspect the winning four-station layout in DXF and check every tested angle in CSV or JSON.
