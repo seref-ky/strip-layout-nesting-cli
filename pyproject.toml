@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "strip-layout-nesting-cli"
+version = "1.0.0"
+description = "Progressive die strip layout and material utilization optimizer"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+  "numpy>=2.0",
+  "ezdxf>=1.4",
+  "matplotlib>=3.9",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "Pillow>=10"]
+
+[project.scripts]
+strip-layout = "strip_layout.cli:main"
+
+[tool.setuptools]
+packages = ["strip_layout"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
