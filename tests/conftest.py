@@ -14,3 +14,10 @@ def example(request):
     name, t = request.param
     blank = load_blank(INPUT/f"{name}_blank.dxf")
     return name, blank, optimize(blank, Settings(t))
+
+# Hypothesis' cache stores absolute paths; keep it out of the repository.
+import tempfile  # noqa: E402
+
+from hypothesis.configuration import set_hypothesis_home_dir  # noqa: E402
+
+set_hypothesis_home_dir(tempfile.gettempdir() + "/hypothesis-cache")
