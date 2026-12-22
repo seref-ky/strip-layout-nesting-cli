@@ -1,0 +1,5 @@
+{
+  "status": "FAIL",
+  "input": "bad_open_contour.dxf",
+  "error": "open or ambiguous contour at (0.0000, 0.5000)"
+}
